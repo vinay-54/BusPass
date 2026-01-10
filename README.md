@@ -2,6 +2,8 @@
 
 A comprehensive web-based application designed to streamline the process of applying for and managing bus passes for students. This system features role-based access for Students and Administrators, facilitating a smooth workflow from application to approval.
 
+##Demo:🔗 https://bus-pass-mocha.vercel.app/pages/landing.html
+
 ## 🌟 Features
 
 ### For Students
@@ -78,3 +80,4 @@ BusPassManagement/
 
 ## 📄 License
 This project is open-source and available for educational purposes.
+
